@@ -50,7 +50,7 @@
   <text x="232" y="78" font-size="15" font-weight="800" letter-spacing="4" fill="#2dd4bf">@hrishikeshkhandade</text>
   <path d="M232 86 C330 62 430 62 520 88" fill="none" stroke="#2dd4bf" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"/>
   <text x="228" y="142" font-size="58" font-weight="800" letter-spacing="-2" fill="url(#hero-name)">Hrishikesh</text>
-  <text x="232" y="178" font-size="18" fill="#5eead4">CS at UIUC · open to Summer 2027 internships</text>
+  <text x="232" y="178" font-size="18" fill="#5eead4">CS at UIUC · seeking Summer 2027 SWE / ML / quant roles</text>
 </g>
 <g class="fade" style="animation-delay:150ms"><g>
   <rect x="48" y="206" width="150" height="30" rx="15" fill="#ffffff" fill-opacity=".05" stroke="#2dd4bf" stroke-opacity=".6"/>
