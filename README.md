@@ -1,10 +1,30 @@
-### Hi, I'm Hrishikesh
+<p align="center">
+  <img src="./assets/hero.svg" alt="Hrishikesh: profile card" width="100%" />
+</p>
 
 I study computer science at the University of Illinois Urbana-Champaign and like
 turning an idea into something people can open and use. Open to Summer 2027
 internships in software, ML and quant.
 
 **[Portfolio](https://portfolio.hrishikhandade.workers.dev)**: every project below has a demo you can try there.
+
+## The city I built this year
+
+<p align="center">
+  <img src="./assets/city.svg" alt="Contribution city: my last year of GitHub contributions in 3D" width="100%" />
+</p>
+
+## Population
+
+<p align="center">
+  <img src="./assets/stats.svg" alt="GitHub stats: stars, contributions, repos, followers" width="100%" />
+</p>
+
+## Landmarks
+
+<p align="center">
+  <img src="./assets/projects.svg" alt="Projects list" width="100%" />
+</p>
 
 | Project | What it is | |
 |---|---|---|
@@ -17,4 +37,20 @@ internships in software, ML and quant.
 
 **Languages:** Python, C++, Java, TypeScript, SQL
 
-[LinkedIn](https://www.linkedin.com/in/hrishikeshkhandade)
+## Visit
+
+<p align="center">
+  <a href="https://portfolio.hrishikhandade.workers.dev">
+    <img src="./assets/visit.svg" alt="GitHub, LinkedIn and Portfolio links" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://portfolio.hrishikhandade.workers.dev">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/hrishikeshkhandade">LinkedIn</a> ·
+  <a href="https://github.com/hrishikeshkhandade">GitHub</a>
+</p>
+
+<p align="center">
+  <sub>Hrishikesh · Cards drawn from live GitHub data by <a href="./scripts/cards.mjs">scripts/cards.mjs</a>, refreshed daily</sub>
+</p>
