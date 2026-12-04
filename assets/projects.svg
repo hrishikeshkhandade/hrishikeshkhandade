@@ -40,7 +40,7 @@
 <g class="fade">
   <text x="52" y="66" class="mono" font-size="15" letter-spacing="3" fill="#2dd4bf">PROJECTS.LIST</text>
   <text x="222" y="66" class="mono" font-size="14" fill="#ccfbf1">./projects.sh --pinned</text>
-  <text x="848" y="66" text-anchor="end" class="mono" font-size="14" fill="#ccfbf1">6 projects</text>
+  <text x="848" y="66" text-anchor="end" class="mono" font-size="14" fill="#ccfbf1">5 projects</text>
   <line x1="48" y1="82" x2="852" y2="82" stroke="#2dd4bf" stroke-opacity=".5"/>
 </g>
 <g class="fade" style="animation-delay:120ms">
@@ -97,56 +97,40 @@
 </g>
 <g class="fade" style="animation-delay:390ms">
   <rect x="459" y="296" width="397" height="172" rx="14" fill="#061416" fill-opacity=".55" stroke="#2dd4bf" stroke-opacity=".45"/>
-  <text x="483" y="319" class="mono" font-size="12.5" fill="#ccfbf1">• hrishikeshkhandade</text>
-  <circle class="pulse" cx="834" cy="315" r="5" fill="#4ade80" fill-opacity="1"/>
+  <text x="483" y="319" class="mono" font-size="12.5" fill="#ccfbf1">• portfolio</text>
+  <circle class="" cx="834" cy="315" r="5" fill="#2dd4bf" fill-opacity="0.6"/>
   <line x1="459" y1="332" x2="856" y2="332" stroke="#2dd4bf" stroke-opacity=".35"/>
-  <text x="483" y="362" class="mono" font-size="20" font-weight="800" fill="#e6fffa">hrishikeshkhandade<tspan class="blink" fill="#2dd4bf"> _</tspan></text>
-  <text x="483" y="386" class="mono" font-size="12.5" fill="#8fd9cc">Profile README</text>
+  <text x="483" y="362" class="mono" font-size="20" font-weight="800" fill="#e6fffa">portfolio<tspan class="blink" fill="#2dd4bf"> _</tspan></text>
+  <text x="483" y="386" class="mono" font-size="12.5" fill="#8fd9cc">My portfolio site: playable demos</text><text x="483" y="404" class="mono" font-size="12.5" fill="#8fd9cc">of my projects, including a C++…</text>
   <g>
   <rect x="483" y="416" width="106" height="22" rx="11" fill="#ffffff" fill-opacity=".05" stroke="#2dd4bf" stroke-opacity=".6"/>
-  <text x="536" y="431.2" class="mono" text-anchor="middle" font-size="12" font-weight="700" fill="#ccfbf1">JavaScript</text>
+  <text x="536" y="431.2" class="mono" text-anchor="middle" font-size="12" font-weight="700" fill="#ccfbf1">TypeScript</text>
 </g>
-  <text x="483" y="456" class="mono" font-size="12.5" fill="#8fd9cc"><tspan fill="#2dd4bf">★</tspan> 0<tspan dx="14">updated just now</tspan></text>
+  <text x="483" y="456" class="mono" font-size="12.5" fill="#8fd9cc"><tspan fill="#2dd4bf">★</tspan> 0<tspan dx="14">updated 9d ago</tspan></text>
   <circle cx="794" cy="392" r="30" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="8"/>
-  <circle cx="794" cy="392" r="30" fill="none" stroke="#60a5fa" stroke-width="8" stroke-linecap="round" stroke-dasharray="188.5 188.5" transform="rotate(-90 794 392)"/>
-  <text x="794" y="397" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#e6fffa">100%</text>
+  <circle cx="794" cy="392" r="30" fill="none" stroke="#60a5fa" stroke-width="8" stroke-linecap="round" stroke-dasharray="156.5 188.5" transform="rotate(-90 794 392)"/>
+  <text x="794" y="397" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#e6fffa">83%</text>
 </g>
 <g class="fade" style="animation-delay:480ms">
   <rect x="44" y="486" width="397" height="172" rx="14" fill="#061416" fill-opacity=".55" stroke="#2dd4bf" stroke-opacity=".45"/>
-  <text x="68" y="509" class="mono" font-size="12.5" fill="#ccfbf1">• portfolio</text>
+  <text x="68" y="509" class="mono" font-size="12.5" fill="#ccfbf1">• tickbook</text>
   <circle class="" cx="419" cy="505" r="5" fill="#2dd4bf" fill-opacity="0.6"/>
   <line x1="44" y1="522" x2="441" y2="522" stroke="#2dd4bf" stroke-opacity=".35"/>
-  <text x="68" y="552" class="mono" font-size="20" font-weight="800" fill="#e6fffa">portfolio<tspan class="blink" fill="#2dd4bf"> _</tspan></text>
-  <text x="68" y="576" class="mono" font-size="12.5" fill="#8fd9cc">My portfolio site: playable demos</text><text x="68" y="594" class="mono" font-size="12.5" fill="#8fd9cc">of my projects, including a C++…</text>
+  <text x="68" y="552" class="mono" font-size="20" font-weight="800" fill="#e6fffa">tickbook<tspan class="blink" fill="#2dd4bf"> _</tspan></text>
+  <text x="68" y="576" class="mono" font-size="12.5" fill="#8fd9cc">C++20 limit order book and</text><text x="68" y="594" class="mono" font-size="12.5" fill="#8fd9cc">matching engine: price-time…</text>
   <g>
-  <rect x="68" y="606" width="106" height="22" rx="11" fill="#ffffff" fill-opacity=".05" stroke="#2dd4bf" stroke-opacity=".6"/>
-  <text x="121" y="621.2" class="mono" text-anchor="middle" font-size="12" font-weight="700" fill="#ccfbf1">TypeScript</text>
+  <rect x="68" y="606" width="68" height="22" rx="11" fill="#ffffff" fill-opacity=".05" stroke="#2dd4bf" stroke-opacity=".6"/>
+  <text x="102" y="621.2" class="mono" text-anchor="middle" font-size="12" font-weight="700" fill="#ccfbf1">cmake</text>
+</g><g>
+  <rect x="144" y="606" width="53" height="22" rx="11" fill="#ffffff" fill-opacity=".05" stroke="#2dd4bf" stroke-opacity=".6"/>
+  <text x="170.5" y="621.2" class="mono" text-anchor="middle" font-size="12" font-weight="700" fill="#ccfbf1">cpp</text>
+</g><g>
+  <rect x="205" y="606" width="68" height="22" rx="11" fill="#ffffff" fill-opacity=".05" stroke="#2dd4bf" stroke-opacity=".6"/>
+  <text x="239" y="621.2" class="mono" text-anchor="middle" font-size="12" font-weight="700" fill="#ccfbf1">cpp20</text>
 </g>
-  <text x="68" y="646" class="mono" font-size="12.5" fill="#8fd9cc"><tspan fill="#2dd4bf">★</tspan> 0<tspan dx="14">updated 9d ago</tspan></text>
+  <text x="68" y="646" class="mono" font-size="12.5" fill="#8fd9cc"><tspan fill="#2dd4bf">★</tspan> 0<tspan dx="14">updated 10d ago</tspan></text>
   <circle cx="379" cy="582" r="30" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="8"/>
-  <circle cx="379" cy="582" r="30" fill="none" stroke="#60a5fa" stroke-width="8" stroke-linecap="round" stroke-dasharray="156.5 188.5" transform="rotate(-90 379 582)"/>
-  <text x="379" y="587" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#e6fffa">83%</text>
-</g>
-<g class="fade" style="animation-delay:570ms">
-  <rect x="459" y="486" width="397" height="172" rx="14" fill="#061416" fill-opacity=".55" stroke="#2dd4bf" stroke-opacity=".45"/>
-  <text x="483" y="509" class="mono" font-size="12.5" fill="#ccfbf1">• tickbook</text>
-  <circle class="" cx="834" cy="505" r="5" fill="#2dd4bf" fill-opacity="0.6"/>
-  <line x1="459" y1="522" x2="856" y2="522" stroke="#2dd4bf" stroke-opacity=".35"/>
-  <text x="483" y="552" class="mono" font-size="20" font-weight="800" fill="#e6fffa">tickbook<tspan class="blink" fill="#2dd4bf"> _</tspan></text>
-  <text x="483" y="576" class="mono" font-size="12.5" fill="#8fd9cc">C++20 limit order book and</text><text x="483" y="594" class="mono" font-size="12.5" fill="#8fd9cc">matching engine: price-time…</text>
-  <g>
-  <rect x="483" y="606" width="68" height="22" rx="11" fill="#ffffff" fill-opacity=".05" stroke="#2dd4bf" stroke-opacity=".6"/>
-  <text x="517" y="621.2" class="mono" text-anchor="middle" font-size="12" font-weight="700" fill="#ccfbf1">cmake</text>
-</g><g>
-  <rect x="559" y="606" width="53" height="22" rx="11" fill="#ffffff" fill-opacity=".05" stroke="#2dd4bf" stroke-opacity=".6"/>
-  <text x="585.5" y="621.2" class="mono" text-anchor="middle" font-size="12" font-weight="700" fill="#ccfbf1">cpp</text>
-</g><g>
-  <rect x="620" y="606" width="68" height="22" rx="11" fill="#ffffff" fill-opacity=".05" stroke="#2dd4bf" stroke-opacity=".6"/>
-  <text x="654" y="621.2" class="mono" text-anchor="middle" font-size="12" font-weight="700" fill="#ccfbf1">cpp20</text>
-</g>
-  <text x="483" y="646" class="mono" font-size="12.5" fill="#8fd9cc"><tspan fill="#2dd4bf">★</tspan> 0<tspan dx="14">updated 10d ago</tspan></text>
-  <circle cx="794" cy="582" r="30" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="8"/>
-  <circle cx="794" cy="582" r="30" fill="none" stroke="#60a5fa" stroke-width="8" stroke-linecap="round" stroke-dasharray="169.6 188.5" transform="rotate(-90 794 582)"/>
-  <text x="794" y="587" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#e6fffa">90%</text>
+  <circle cx="379" cy="582" r="30" fill="none" stroke="#60a5fa" stroke-width="8" stroke-linecap="round" stroke-dasharray="169.6 188.5" transform="rotate(-90 379 582)"/>
+  <text x="379" y="587" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#e6fffa">90%</text>
 </g>
 </svg>
