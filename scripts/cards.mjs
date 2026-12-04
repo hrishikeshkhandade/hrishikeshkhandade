@@ -7,7 +7,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 const CONFIG = {
   login: "hrishikeshkhandade",
   name: "Hrishikesh",
-  tagline: "CS at UIUC · open to Summer 2027 internships",
+  tagline: "CS at UIUC · seeking Summer 2027 SWE / ML / quant roles",
   links: [
     { icon: "G", label: "GitHub", value: "@hrishikeshkhandade" },
     { icon: "in", label: "LinkedIn", value: "/in/hrishikeshkhandade" },
